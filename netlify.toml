@@ -1,4 +1,5 @@
 [[redirects]]
   from = "/*"
-  to = "/index.html"
-  status = 404
+  to = "https://pepelsbey.dev/projects/is-geolocation-part-of-html5/"
+  status = 301
+  force = true
